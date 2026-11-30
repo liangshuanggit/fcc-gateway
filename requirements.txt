@@ -1,0 +1,1 @@
+free-claude-code==6.19.65
